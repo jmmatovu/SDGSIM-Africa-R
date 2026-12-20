@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Ethiopia","ref0",45503,11736,3.73454537547541e-07,"WALRAS  2039",TRUE,271.9
+"Ethiopia","base",45444,12459,1.45692444973047e-07,"WALRAS  2040",TRUE,100.3

@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Namibia","ref0",44400,11688,2.0518552265347e-07,"QENR c-edusg|grd1 2040",TRUE,184.1
+"Namibia","base",44294,12407,2.05185602936937e-07,"QENR c-edusg|grd1 2040",TRUE,92.9

@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"BurkinaFaso","ref0",45719,11832,8.9390505602895e-07,"QENR c-edusg|grd1 2040",TRUE,231.6
+"BurkinaFaso","base",45630,12555,8.9390495390893e-07,"QENR c-edusg|grd1 2040",TRUE,103.6

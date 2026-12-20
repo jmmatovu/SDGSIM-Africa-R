@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Ghana","ref0",45600,11472,1.88028131936439e-07,"WALRAS  2036",TRUE,259.9
+"Ghana","base",45454,12193,8.1127730106241e-08,"WALRAS  2036",TRUE,148.2

@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Algeria","ref0",47832,12168,7.84983991141576e-08,"WALRAS  2020",TRUE,296.7
+"Algeria","base",48056,12904,7.71975730006648e-08,"WALRAS  2020",TRUE,100.7

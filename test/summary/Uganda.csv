@@ -1,0 +1,15 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Uganda","ref0",46031,11832,1.16406815830253e-07,"QENR c-edusg|grd1 2040",TRUE,116
+"Uganda","base",45909,12552,1.16407385500533e-07,"QENR c-edusg|grd1 2040",TRUE,45.5
+"Uganda","agr-tfp",45909,12552,1.16327132575163e-07,"QENR c-edusg|grd1 2040",TRUE,50.1
+"Uganda","health+",45909,12552,5.16320090409768e-07,"WALRAS  2025",TRUE,49
+"Uganda","edu+",45909,12552,1.19116864085134e-07,"QENR c-edusg|grd1 2031",TRUE,47.3
+"Uganda","wash+",45909,12552,1.16503117317688e-07,"QENR c-edusg|grd1 2040",TRUE,50.6
+"Uganda","infra+",45909,12552,1.16501279169711e-07,"QENR c-edusg|grd1 2040",TRUE,49.4
+"Uganda","tariff-cut",45904,12552,1.16392791103464e-07,"QENR c-edusg|grd1 2040",TRUE,61.4
+"Uganda","grant-cut",45909,12552,1.16386971444945e-07,"QENR c-edusg|grd1 2040",TRUE,47.6
+"Uganda","fuel-price",45909,12552,1.16310396054547e-07,"QENR c-edusg|grd1 2040",TRUE,59.5
+"Uganda","fuel-spike",45909,12552,1.16396343300629e-07,"QENR c-edusg|grd1 2040",TRUE,48.8
+"Uganda","crop-boom",45909,12552,1.16377470147657e-07,"QENR c-edusg|grd1 2040",TRUE,57.4
+"Uganda","health-debt",45909,12552,1.16023032469578e-07,"QENR c-edusg|grd1 2040",TRUE,50.5
+"Uganda","sdg-package",45909,12552,6.61968730742505e-07,"WALRAS  2025",TRUE,49.8

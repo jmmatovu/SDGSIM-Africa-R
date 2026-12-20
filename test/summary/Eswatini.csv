@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Eswatini","ref0",45504,11664,5.63939178393889e-08,"WALRAS  2020",TRUE,302.4
+"Eswatini","base",45462,12389,5.16537806677229e-08,"WALRAS  2020",TRUE,103.3

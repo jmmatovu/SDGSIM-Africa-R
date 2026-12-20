@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Malawi","ref0",32888,9139,1.92969553805282e-07,"WALRAS  2035",TRUE,276.7
+"Malawi","base",32814,9734,1.97724609579039e-07,"WALRAS  2032",TRUE,106.4

@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Mali","ref0",46392,12120,9.72234615352938e-08,"QENR c-edusg|grd1 2040",TRUE,357.5
+"Mali","base",46392,12846,9.72237777382361e-08,"QENR c-edusg|grd1 2040",TRUE,92.1

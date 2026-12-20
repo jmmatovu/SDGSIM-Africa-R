@@ -1,0 +1,26 @@
+[
+  {
+    "name": "base",
+    "description": "business as usual",
+    "active": true,
+    "shocks": []
+  },
+  {
+    "name": "senario1",
+    "description": "senario1",
+    "active": true,
+    "shocks": [
+      {
+        "param": "govspnd_gdp",
+        "items": [
+          "c-mach"
+        ],
+        "from": 3,
+        "to": 7,
+        "mode": "pct",
+        "value": 6,
+        "profile": {}
+      }
+    ]
+  }
+]

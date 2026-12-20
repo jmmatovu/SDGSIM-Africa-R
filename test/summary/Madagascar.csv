@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Madagascar","ref0",46007,11856,0.00219936353365172,"PQ c-real 2017",FALSE,393.2
+"Madagascar","base",45882,12603,0.00219936353365172,"PQ c-real 2017",FALSE,142.4

@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Niger","ref0",47064,12096,1.09419082505293e-06,"QENR c-edusg|grd1 2040",TRUE,194.2
+"Niger","base",46996,12821,1.09419142327812e-06,"QENR c-edusg|grd1 2040",TRUE,91.4

@@ -1,0 +1,39 @@
+"country","gtap","options","log_identical","differences","maxrel","detail","seconds"
+"Egypt","egy","",TRUE,0,0,"",76
+"Morocco","mar","",TRUE,0,0,"",68
+"Tunisia","tun","",TRUE,0,0,"",67
+"Algeria","dza","",FALSE,3,3.07035190377246,"par sam 3.1e+00; par govinv0 4.6e-04; par qfbase0 2.6e+00",75
+"Benin","ben","",TRUE,0,0,"",72
+"BurkinaFaso","bfa","",TRUE,0,0,"",70
+"Cameroon","cmr","",FALSE,2,10.4089801637742,"par sam 1.0e+01; par qfbase0 1.3e+00",63
+"CotedIvoire","civ","",FALSE,2,35.0758124811263,"par sam 3.5e+01; par qfbase0 3.8e-01",73
+"Ghana","gha","",FALSE,3,0.0210322661174562,"par keys sam; par govinv0 1.0e-04; par qfbase0 2.1e-02",77
+"Guinea","gin","robust short",TRUE,0,0,"",102
+"Mali","mli","",FALSE,3,5.200617,"par sam 5.2e+00; par qfbase0 8.8e-01; par shredu0 1.0e-04",59
+"Niger","ner","",TRUE,0,0,"",58
+"Nigeria","nga","",FALSE,3,0.0541202809187998,"par sam 5.4e-02; par govinv0 3.3e-04; par qfbase0 2.8e-02",58
+"Senegal","sen","",TRUE,0,0,"",59
+"Togo","tgo","",TRUE,0,0,"",60
+"CentralAfricanRep","caf","short",TRUE,0,0,"",91
+"Chad","tcd","",FALSE,4,11.3502857455789,"par sam 1.1e+01; par govinv0 5.8e-05; par qfbase0 1.1e-01; par frisch 2.2e-04",54
+"Congo","cog","short",TRUE,0,0,"",77
+"DRCongo","cod","",FALSE,3,3.65148084772177,"par sam 3.7e+00; par govinv0 4.0e-04; par qfbase0 1.2e-01",77
+"EquatorialGuinea","gnq","",FALSE,4,0.52416128475517,"par sam 5.2e-01; par govinv0 8.9e-04; par qfbase0 1.3e-01; par frisch 4.2e-04",86
+"Gabon","gab","",FALSE,3,0.00711678529483653,"par sam 7.1e-03; par govinv0 8.0e-05; par qfbase0 4.4e-03",90
+"Comoros","com","",FALSE,3,2.59772455329308,"par sam 2.6e+00; par govinv0 2.3e-01; par qfbase0 5.5e-02",78
+"Ethiopia","eth","",FALSE,NA,NA,"FAILED: missing value where TRUE/FALSE needed",NA
+"Kenya","ken","",FALSE,NA,NA,"FAILED: missing value where TRUE/FALSE needed",NA
+"Uganda","uga","",TRUE,0,0,"",77
+"Rwanda","rwa","",FALSE,3,1.6812,"par keys sam; par govinv0 4.2e-04; par qfbase0 1.7e+00",81
+"Madagascar","mdg","",TRUE,0,1.65397062166211e-16,"",84
+"Malawi","mwi","robust short",TRUE,0,0,"",118
+"Mauritius","mus","",FALSE,1,0.0811093110027287,"par sam 8.1e-02",77
+"Mozambique","moz","",FALSE,4,0.067824405642695,"par sam 6.8e-02; par govinv0 5.0e-04; par qfbase0 3.3e-02; par frisch 6.1e-04",72
+"Sudan","sdn","",TRUE,0,0,"",70
+"Tanzania","tza","",TRUE,0,0,"",60
+"Zambia","zmb","",TRUE,0,0,"",48
+"Zimbabwe","zwe","",TRUE,0,0,"",47
+"Botswana","bwa","",FALSE,3,0.142071651673212,"par sam 1.4e-01; par sdgkeyindic 4.7e-03; par sdgscen 4.7e-03",40
+"Eswatini","swz","",TRUE,0,0,"",41
+"Namibia","nam","",TRUE,0,0,"",43
+"SouthAfrica","zaf","",TRUE,0,0,"",41

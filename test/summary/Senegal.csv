@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Senegal","ref0",46271,11448,1.12728764994147e-06,"QENR c-edusg|grd1 2040",TRUE,201.4
+"Senegal","base",46183,12172,1.12728806858648e-06,"QENR c-edusg|grd1 2040",TRUE,80.2

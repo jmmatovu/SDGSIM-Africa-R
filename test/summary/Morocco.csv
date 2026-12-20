@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Morocco","ref0",47208,11640,5.11313995146108e-07,"QENR c-edusg|grd1 2040",TRUE,314
+"Morocco","base",47286,12371,5.11313955760683e-07,"QENR c-edusg|grd1 2040",TRUE,79.6

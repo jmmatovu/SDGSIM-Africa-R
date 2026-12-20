@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"EquatorialGuinea","ref0",45695,12096,4.2584923089571e-07,"QENR c-edusg|grd1 2025",TRUE,304.3
+"EquatorialGuinea","base",45635,12827,4.25849243399362e-07,"QENR c-edusg|grd1 2025",TRUE,109.1

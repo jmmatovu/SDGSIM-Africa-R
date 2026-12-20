@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"CotedIvoire","ref0",47928,11784,2.93523231361843e-07,"QENR c-edusg|grd1 2040",TRUE,334.4
+"CotedIvoire","base",47796,12508,2.93522225670672e-07,"QENR c-edusg|grd1 2040",TRUE,132.1

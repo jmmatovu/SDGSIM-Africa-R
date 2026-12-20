@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"CentralAfricanRep","ref0",36460,9386,6.83209542563152e-08,"WALRAS  2034",TRUE,203.9
+"CentralAfricanRep","base",36457,9994,3.09410886343725e-07,"QE c-wood 2035",TRUE,49.1

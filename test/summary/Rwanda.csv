@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Rwanda","ref0",45960,11808,9.09042257226531e-07,"QENR c-edusg|grd1 2040",TRUE,198.9
+"Rwanda","base",45948,12533,9.09044750953408e-07,"QENR c-edusg|grd1 2040",TRUE,74.9

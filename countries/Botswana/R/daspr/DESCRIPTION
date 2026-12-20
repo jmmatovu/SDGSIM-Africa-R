@@ -1,0 +1,23 @@
+Package: daspr
+Type: Package
+Title: Distributive Analysis in R (Port of the Stata DASP Package)
+Version: 0.1.0
+Authors@R: c(
+    person("daspr", "contributors", role = c("aut", "cre"),
+           email = "noreply@example.org"))
+Description: An R port of DASP (Distributive Analysis Stata Package) by
+    Abdelkrim Araar and Jean-Yves Duclos. Provides estimators for poverty,
+    inequality, polarization, pro-poor growth, redistribution and
+    progressivity, together with Lorenz and concentration curves, dominance
+    tests and decompositions. Every estimator reports design-based standard
+    errors and confidence intervals computed by Taylor linearization,
+    accounting for sampling weights, stratification and clustering, mirroring
+    the behaviour of DASP's 'svy:' machinery in Stata.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 3.6.0)
+Imports: stats, graphics, grDevices
+Suggests: testthat (>= 3.0.0)
+LazyData: true
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

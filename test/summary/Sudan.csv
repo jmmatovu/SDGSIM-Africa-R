@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Sudan","ref0",47303,12288,1.82614274886915e-07,"WALRAS  2018",TRUE,196.6
+"Sudan","base",47230,13008,1.83029934726796e-07,"WALRAS  2018",TRUE,86

@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Cameroon","ref0",48479,12000,6.02606042878961e-08,"QENR c-edutg|grd4 2040",TRUE,250
+"Cameroon","base",48416,12727,6.02591662288708e-08,"QENR c-edutg|grd4 2040",TRUE,113.8

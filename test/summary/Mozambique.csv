@@ -1,0 +1,3 @@
+"country","sim","compared","report_only","maxrel","worst","pass","seconds"
+"Mozambique","ref0",47207,12072,1.48349350576277e-06,"QENR c-edusg|grd1 2040",TRUE,217.6
+"Mozambique","base",47198,12799,1.48349366351673e-06,"QENR c-edusg|grd1 2040",TRUE,81.4
